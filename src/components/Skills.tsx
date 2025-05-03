@@ -7,28 +7,28 @@ interface Skill {
   color: string;
 }
 
-const frontendSkills: Skill[] = [
-  { name: "React", level: 90, color: "from-blue-500 to-cyan-400" },
-  { name: "TypeScript", level: 85, color: "from-blue-600 to-blue-400" },
-  { name: "Three.js", level: 80, color: "from-purple-500 to-purple-400" },
-  { name: "CSS/SASS", level: 85, color: "from-pink-500 to-pink-400" },
-  { name: "Tailwind CSS", level: 90, color: "from-cyan-500 to-cyan-400" },
+const programmingSkills: Skill[] = [
+  { name: "C", level: 85, color: "from-blue-500 to-blue-400" },
+  { name: "C++", level: 80, color: "from-blue-600 to-blue-500" },
+  { name: "Python", level: 90, color: "from-yellow-500 to-yellow-400" },
+  { name: "Java", level: 75, color: "from-red-500 to-red-400" },
+  { name: "Dart", level: 80, color: "from-cyan-500 to-cyan-400" },
 ];
 
-const backendSkills: Skill[] = [
-  { name: "Node.js", level: 85, color: "from-green-500 to-green-400" },
-  { name: "Express", level: 80, color: "from-gray-600 to-gray-400" },
-  { name: "MongoDB", level: 75, color: "from-green-600 to-green-500" },
-  { name: "GraphQL", level: 70, color: "from-pink-600 to-pink-500" },
-  { name: "API Design", level: 85, color: "from-blue-500 to-blue-400" },
+const webDevSkills: Skill[] = [
+  { name: "React.js", level: 90, color: "from-blue-500 to-blue-400" },
+  { name: "Node.js", level: 85, color: "from-green-600 to-green-500" },
+  { name: "HTML/CSS", level: 95, color: "from-orange-500 to-orange-400" },
+  { name: "Bootstrap", level: 90, color: "from-purple-600 to-purple-500" },
+  { name: "Django", level: 75, color: "from-green-700 to-green-600" },
 ];
 
-const otherSkills: Skill[] = [
-  { name: "Git/GitHub", level: 90, color: "from-orange-500 to-orange-400" },
-  { name: "UI/UX Design", level: 75, color: "from-indigo-500 to-indigo-400" },
-  { name: "Performance Optimization", level: 80, color: "from-yellow-500 to-yellow-400" },
-  { name: "Responsive Design", level: 90, color: "from-red-500 to-red-400" },
-  { name: "Testing (Jest)", level: 70, color: "from-green-500 to-green-400" },
+const dataSkills: Skill[] = [
+  { name: "TensorFlow", level: 80, color: "from-orange-500 to-orange-400" },
+  { name: "Scikit-learn", level: 85, color: "from-blue-500 to-blue-400" },
+  { name: "Google Colab", level: 90, color: "from-yellow-500 to-yellow-400" },
+  { name: "Jupyter Notebook", level: 90, color: "from-red-500 to-red-400" },
+  { name: "Data Analytics", level: 85, color: "from-green-500 to-green-400" },
 ];
 
 const SkillBar = ({ skill, delay }: { skill: Skill; delay: number }) => {
@@ -122,7 +122,7 @@ const Skills = () => {
           </h2>
           
           <p data-animate className="text-foreground/70 mb-0 opacity-0 translate-y-10 transition-all duration-700 delay-200">
-            A comprehensive overview of my technical abilities and professional expertise.
+            A comprehensive overview of my technical abilities across programming languages, web development, and data science.
           </p>
         </div>
         
@@ -132,10 +132,10 @@ const Skills = () => {
               <div className="h-10 w-10 rounded-lg bg-primary/20 flex items-center justify-center">
                 <span className="text-xl">🖥️</span>
               </div>
-              <h3 className="text-xl font-bold">Frontend</h3>
+              <h3 className="text-xl font-bold">Programming Languages</h3>
             </div>
             
-            {frontendSkills.map((skill, index) => (
+            {programmingSkills.map((skill, index) => (
               <SkillBar key={skill.name} skill={skill} delay={index * 100} />
             ))}
           </div>
@@ -145,10 +145,10 @@ const Skills = () => {
               <div className="h-10 w-10 rounded-lg bg-secondary/20 flex items-center justify-center">
                 <span className="text-xl">⚙️</span>
               </div>
-              <h3 className="text-xl font-bold">Backend</h3>
+              <h3 className="text-xl font-bold">Web Development</h3>
             </div>
             
-            {backendSkills.map((skill, index) => (
+            {webDevSkills.map((skill, index) => (
               <SkillBar key={skill.name} skill={skill} delay={300 + index * 100} />
             ))}
           </div>
@@ -156,12 +156,12 @@ const Skills = () => {
           <div data-animate className="bg-card rounded-xl border border-border/50 p-6 opacity-0 translate-y-10 transition-all duration-700 delay-500">
             <div className="flex items-center gap-3 mb-6">
               <div className="h-10 w-10 rounded-lg bg-foreground/10 flex items-center justify-center">
-                <span className="text-xl">🛠️</span>
+                <span className="text-xl">🧠</span>
               </div>
-              <h3 className="text-xl font-bold">Other Skills</h3>
+              <h3 className="text-xl font-bold">Data Science & AI</h3>
             </div>
             
-            {otherSkills.map((skill, index) => (
+            {dataSkills.map((skill, index) => (
               <SkillBar key={skill.name} skill={skill} delay={600 + index * 100} />
             ))}
           </div>
@@ -171,8 +171,8 @@ const Skills = () => {
           <div data-animate className="opacity-0 translate-y-10 transition-all duration-700 delay-600">
             <h3 className="text-2xl font-bold mb-6">My Development Approach</h3>
             <p className="text-foreground/70 mb-4">
-              I focus on creating clean, efficient code that delivers exceptional user experiences. 
-              My development process emphasizes:
+              I focus on creating intuitive, efficient applications with clean code and optimal user experiences.
+              My development process prioritizes:
             </p>
             
             <ul className="space-y-3 mb-6">
@@ -182,7 +182,7 @@ const Skills = () => {
                     <circle cx="4" cy="4" r="3" />
                   </svg>
                 </div>
-                <span>Performance optimization for fast-loading applications</span>
+                <span>User-centered design with intuitive interfaces</span>
               </li>
               <li className="flex items-start gap-3">
                 <div className="rounded-full bg-primary/20 p-1 mt-1">
@@ -190,7 +190,7 @@ const Skills = () => {
                     <circle cx="4" cy="4" r="3" />
                   </svg>
                 </div>
-                <span>Responsive design that works beautifully across all devices</span>
+                <span>Responsive layouts that work across all devices</span>
               </li>
               <li className="flex items-start gap-3">
                 <div className="rounded-full bg-primary/20 p-1 mt-1">
@@ -198,7 +198,7 @@ const Skills = () => {
                     <circle cx="4" cy="4" r="3" />
                   </svg>
                 </div>
-                <span>Accessible interfaces that work for all users</span>
+                <span>Data-driven solutions with ML integration</span>
               </li>
               <li className="flex items-start gap-3">
                 <div className="rounded-full bg-primary/20 p-1 mt-1">
@@ -206,41 +206,40 @@ const Skills = () => {
                     <circle cx="4" cy="4" r="3" />
                   </svg>
                 </div>
-                <span>Clean, maintainable code following best practices</span>
+                <span>Robust API architecture for seamless integration</span>
               </li>
             </ul>
           </div>
           
           <div data-animate className="opacity-0 translate-y-10 transition-all duration-700 delay-700">
-            <h3 className="text-2xl font-bold mb-6">Continued Learning</h3>
+            <h3 className="text-2xl font-bold mb-6">Tools & Frameworks</h3>
             <p className="text-foreground/70 mb-4">
-              Technology is constantly evolving, and I'm committed to growing with it. 
-              Currently, I'm focused on enhancing my skills in:
+              I leverage modern tools and frameworks to build efficient, scalable applications:
             </p>
             
             <div className="grid grid-cols-2 gap-4">
               <div className="bg-card border border-border/50 rounded-lg p-4">
-                <h4 className="font-medium mb-2">Advanced WebGL</h4>
+                <h4 className="font-medium mb-2">Mobile Development</h4>
                 <p className="text-sm text-foreground/70">
-                  Creating more complex 3D scenes and interactions for web applications
+                  Flutter, Firebase, Expo Go, Figma
                 </p>
               </div>
               <div className="bg-card border border-border/50 rounded-lg p-4">
-                <h4 className="font-medium mb-2">React Server Components</h4>
+                <h4 className="font-medium mb-2">Web Development</h4>
                 <p className="text-sm text-foreground/70">
-                  Building with the latest React patterns for optimal performance
+                  React.js, HTML/CSS, Bootstrap, Django
                 </p>
               </div>
               <div className="bg-card border border-border/50 rounded-lg p-4">
-                <h4 className="font-medium mb-2">AI Integration</h4>
+                <h4 className="font-medium mb-2">Data Science</h4>
                 <p className="text-sm text-foreground/70">
-                  Implementing AI solutions to enhance application functionality
+                  TensorFlow, Scikit-learn, Jupyter, Machine Learning
                 </p>
               </div>
               <div className="bg-card border border-border/50 rounded-lg p-4">
-                <h4 className="font-medium mb-2">Web Animations API</h4>
+                <h4 className="font-medium mb-2">Other Tools</h4>
                 <p className="text-sm text-foreground/70">
-                  Creating more performant and complex animations
+                  Git, Supabase, Power BI, REST APIs
                 </p>
               </div>
             </div>

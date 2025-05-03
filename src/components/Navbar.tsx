@@ -2,6 +2,7 @@
 import { useState, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
+import { Github, Linkedin, Mail } from 'lucide-react';
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -28,7 +29,7 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <div className="flex items-center gap-2">
           <div className="h-10 w-10 rounded-full bg-gradient-to-r from-primary to-secondary shadow-glow"></div>
-          <span className="text-xl font-bold">Portfolio</span>
+          <span className="text-xl font-bold">Balu K</span>
         </div>
 
         <nav className="hidden md:flex items-center gap-8">
@@ -44,9 +45,20 @@ const Navbar = () => {
           ))}
         </nav>
 
-        <Button variant="outline" className="glass border-primary/20 hover:border-primary/40 text-sm">
-          Download CV
-        </Button>
+        <div className="hidden md:flex items-center gap-3">
+          <a href="mailto:bbalub420@gmail.com" className="text-foreground/70 hover:text-foreground transition-colors">
+            <Mail className="h-5 w-5" />
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-foreground transition-colors">
+            <Linkedin className="h-5 w-5" />
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-foreground transition-colors">
+            <Github className="h-5 w-5" />
+          </a>
+          <Button variant="outline" className="glass border-primary/20 hover:border-primary/40 text-sm ml-2">
+            Download CV
+          </Button>
+        </div>
       </div>
     </header>
   );

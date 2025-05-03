@@ -54,8 +54,8 @@ const About = () => {
           </h2>
           
           <p data-animate className="text-foreground/70 mb-8 opacity-0 translate-y-10 transition-all duration-700 delay-200">
-            I'm a passionate developer focused on creating immersive digital experiences
-            that combine stunning design with cutting-edge technology.
+            I'm a passionate developer with a B.Tech in Artificial Intelligence and Data Science from 
+            Karunya Institute of Technology and Sciences, focused on creating innovative web and mobile solutions.
           </p>
         </div>
         
@@ -63,17 +63,17 @@ const About = () => {
           <Card3D className="p-6 md:p-8">
             <div data-animate className="opacity-0 translate-y-10 transition-all duration-700 delay-300">
               <div className="h-12 w-12 rounded-lg bg-primary/20 flex items-center justify-center mb-6">
-                <span className="text-xl">🧠</span>
+                <span className="text-xl">💻</span>
               </div>
               
-              <h3 className="text-xl font-bold mb-3">Creative Problem Solver</h3>
+              <h3 className="text-xl font-bold mb-3">Full-Stack Development</h3>
               <p className="text-foreground/70 mb-6">
-                I approach each project as a unique challenge, finding innovative solutions
-                to complex problems.
+                Experienced in building web applications using React.js, Node.js, and modern frameworks
+                with a focus on real-time systems and API integration.
               </p>
               
               <a href="#projects" className="flex items-center text-primary hover:text-primary/80 transition-colors font-medium">
-                See My Approach
+                See My Projects
                 <ArrowRight className="ml-2 h-4 w-4" />
               </a>
             </div>
@@ -82,12 +82,13 @@ const About = () => {
           <Card3D className="p-6 md:p-8">
             <div data-animate className="opacity-0 translate-y-10 transition-all duration-700 delay-400">
               <div className="h-12 w-12 rounded-lg bg-secondary/20 flex items-center justify-center mb-6">
-                <span className="text-xl">⚙️</span>
+                <span className="text-xl">📱</span>
               </div>
               
-              <h3 className="text-xl font-bold mb-3">Technical Expertise</h3>
+              <h3 className="text-xl font-bold mb-3">Mobile App Development</h3>
               <p className="text-foreground/70 mb-6">
-                Proficient in modern web technologies including React, Three.js, and advanced CSS animations.
+                Creating Flutter-based mobile applications with strong UI design principles
+                and seamless API integration for real-time data handling.
               </p>
               
               <a href="#skills" className="flex items-center text-secondary hover:text-secondary/80 transition-colors font-medium">
@@ -100,12 +101,13 @@ const About = () => {
           <Card3D className="p-6 md:p-8">
             <div data-animate className="opacity-0 translate-y-10 transition-all duration-700 delay-500">
               <div className="h-12 w-12 rounded-lg bg-foreground/10 flex items-center justify-center mb-6">
-                <span className="text-xl">🚀</span>
+                <span className="text-xl">🧠</span>
               </div>
               
-              <h3 className="text-xl font-bold mb-3">User-Centric Design</h3>
+              <h3 className="text-xl font-bold mb-3">Data Science & AI</h3>
               <p className="text-foreground/70 mb-6">
-                Creating intuitive and beautiful interfaces that prioritize the user experience.
+                Implementing machine learning solutions for real-world problems
+                including loan approval prediction and food waste monitoring.
               </p>
               
               <a href="#contact" className="flex items-center text-foreground hover:text-foreground/80 transition-colors font-medium">
@@ -120,12 +122,12 @@ const About = () => {
           <div data-animate className="opacity-0 translate-y-10 transition-all duration-700 delay-600">
             <h3 className="text-2xl font-bold mb-6">My Professional Journey</h3>
             <p className="text-foreground/70 mb-4">
-              With over several years of experience in web development, I've worked on a diverse range of projects
-              from interactive websites to complex web applications.
+              Currently working as a Full Stack Development Trainee at KIDS, Karunya University since August 2021, 
+              focusing on real-time web applications using React.js and Node.js.
             </p>
             <p className="text-foreground/70 mb-6">
-              My passion for creating seamless user experiences drives me to stay at the cutting edge of web technology,
-              constantly learning and improving my craft.
+              Previously interned in Data Science at CodTech IT Solutions and Mobile App Development at Nandha Infotech, 
+              gaining valuable experience in data analysis, machine learning, and Flutter development.
             </p>
             
             <div className="space-y-4">
@@ -134,8 +136,8 @@ const About = () => {
                   1
                 </div>
                 <div>
-                  <h4 className="font-medium">Discovery & Planning</h4>
-                  <p className="text-sm text-foreground/70">Understanding goals and creating a strategic plan</p>
+                  <h4 className="font-medium">Education</h4>
+                  <p className="text-sm text-foreground/70">B.Tech in Artificial Intelligence and Data Science, Karunya Institute (2027)</p>
                 </div>
               </div>
               
@@ -144,8 +146,8 @@ const About = () => {
                   2
                 </div>
                 <div>
-                  <h4 className="font-medium">Design & Development</h4>
-                  <p className="text-sm text-foreground/70">Creating beautiful, functional solutions</p>
+                  <h4 className="font-medium">Industry Experience</h4>
+                  <p className="text-sm text-foreground/70">Full Stack Development, Mobile App Development, Data Science</p>
                 </div>
               </div>
               
@@ -154,8 +156,8 @@ const About = () => {
                   3
                 </div>
                 <div>
-                  <h4 className="font-medium">Testing & Refinement</h4>
-                  <p className="text-sm text-foreground/70">Ensuring perfect execution and performance</p>
+                  <h4 className="font-medium">Specialized Projects</h4>
+                  <p className="text-sm text-foreground/70">AgriGenesis, Sparks Website, Food Waste Monitor</p>
                 </div>
               </div>
             </div>
@@ -167,10 +169,10 @@ const About = () => {
                 <div className="animate-float w-full h-full rounded-2xl bg-gradient-to-br from-primary to-secondary p-px">
                   <div className="w-full h-full rounded-2xl bg-card flex items-center justify-center">
                     <div className="text-center p-8">
-                      <span className="text-6xl mb-4 inline-block">💻</span>
+                      <span className="text-6xl mb-4 inline-block">💼</span>
                       <h4 className="text-xl font-bold mb-2">Full Stack Developer</h4>
                       <p className="text-foreground/70 text-sm">
-                        Specializing in React, TypeScript, and 3D web experiences
+                        Specializing in React.js, Flutter, and Data Science applications
                       </p>
                     </div>
                   </div>

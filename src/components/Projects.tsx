@@ -17,30 +17,30 @@ interface Project {
 
 const projects: Project[] = [
   {
-    title: "3D Interactive Portfolio",
-    description: "A stunning portfolio website with 3D elements and interactive animations.",
-    image: "https://images.unsplash.com/photo-1481349518771-20055b2a7b24?q=80&w=1000&auto=format&fit=crop",
-    tags: ["React", "Three.js", "GSAP"],
+    title: "AgriGenesis - UI Design",
+    description: "A user-friendly Figma app for farmers with crop management, weather updates, forums, and essential farming tools.",
+    image: "https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?q=80&w=1000&auto=format&fit=crop",
+    tags: ["Figma", "UI/UX", "Product Design"],
     links: {
       demo: "#",
       code: "#"
     }
   },
   {
-    title: "E-Commerce Platform",
-    description: "A modern e-commerce platform with 3D product visualization.",
-    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1000&auto=format&fit=crop",
-    tags: ["React", "Node.js", "WebGL"],
+    title: "Sparks - Frontend Website",
+    description: "A responsive frontend website built with HTML, CSS, JavaScript, and Bootstrap, showcasing interactive elements and modern design.",
+    image: "https://images.unsplash.com/photo-1481887328591-3e277f9473dc?q=80&w=1000&auto=format&fit=crop",
+    tags: ["HTML", "CSS", "JavaScript", "Bootstrap"],
     links: {
       demo: "#",
       code: "#"
     }
   },
   {
-    title: "Data Visualization Dashboard",
-    description: "An interactive dashboard for visualizing complex data sets in 3D space.",
-    image: "https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=1000&auto=format&fit=crop",
-    tags: ["D3.js", "React", "TypeScript"],
+    title: "Food Waste Monitor",
+    description: "A website that tracks available food stock, identifies expired items, and presents data using trend analysis with an interactive design.",
+    image: "https://images.unsplash.com/photo-1488376739361-ed24c9beb6d0?q=80&w=1000&auto=format&fit=crop",
+    tags: ["React.js", "Django", "Machine Learning"],
     links: {
       demo: "#",
       code: "#"
@@ -99,7 +99,7 @@ const Projects = () => {
           </h2>
           
           <p data-animate className="text-foreground/70 mb-0 opacity-0 translate-y-10 transition-all duration-700 delay-200">
-            A showcase of my recent work, featuring interactive experiences and innovative solutions.
+            A showcase of my work across UI design, web development, and machine learning applications.
           </p>
         </div>
         

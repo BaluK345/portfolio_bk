@@ -42,16 +42,16 @@ const Hero = () => {
               className="transition-all duration-1000 delay-300 opacity-0 translate-y-10"
             >
               <span className="inline-block py-1 px-3 rounded-full bg-primary/10 border border-primary/20 text-sm mb-4">
-                Full-Stack Developer
+                Full-Stack Developer & AI Specialist
               </span>
               
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
-                Creating <span className="gradient-text">Digital Experiences</span> With Purpose
+                BALU <span className="gradient-text">K</span>
               </h1>
               
               <p className="text-foreground/70 text-lg mb-8 max-w-lg">
-                I build modern web applications with stunning 3D visuals and smooth animations
-                that leave a lasting impression.
+                Building innovative web applications, mobile solutions, and data science projects 
+                with AI-driven technologies and intuitive user interfaces.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4">
@@ -67,15 +67,28 @@ const Hero = () => {
               <div className="mt-12 flex items-center gap-6">
                 <div className="h-px flex-grow bg-foreground/10"></div>
                 <div className="flex items-center gap-4">
-                  {['github', 'linkedin', 'instagram'].map((social) => (
-                    <a
-                      key={social}
-                      href={`#${social}`}
-                      className="flex items-center justify-center w-10 h-10 rounded-full glass border border-foreground/10 hover:border-primary/50 transition-all"
-                    >
-                      <span className="capitalize text-xs">{social[0]}</span>
-                    </a>
-                  ))}
+                  <a
+                    href="mailto:bbalub420@gmail.com"
+                    className="flex items-center justify-center w-10 h-10 rounded-full glass border border-foreground/10 hover:border-primary/50 transition-all"
+                  >
+                    <span className="text-xs">M</span>
+                  </a>
+                  <a
+                    href="https://linkedin.com"
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-center w-10 h-10 rounded-full glass border border-foreground/10 hover:border-primary/50 transition-all"
+                  >
+                    <span className="text-xs">L</span>
+                  </a>
+                  <a
+                    href="https://github.com"
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-center w-10 h-10 rounded-full glass border border-foreground/10 hover:border-primary/50 transition-all"
+                  >
+                    <span className="text-xs">G</span>
+                  </a>
                 </div>
               </div>
             </div>
@@ -88,10 +101,9 @@ const Hero = () => {
                   bg-gradient-to-br from-primary to-secondary opacity-20 blur-2xl"></div>
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 md:w-72 md:h-72 rounded-full border-2 
                   border-white/10 backdrop-blur-sm shadow-xl animate-rotate-slow"></div>
-                {/* Replace with actual profile image */}
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 md:w-60 md:h-60 rounded-full 
                   bg-gradient-to-b from-black to-background border border-white/10 flex items-center justify-center text-4xl font-bold shadow-glow">
-                  3D
+                  BK
                 </div>
               </div>
             </div>

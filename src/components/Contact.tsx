@@ -103,7 +103,7 @@ const Contact = () => {
                   <div>
                     <p className="text-sm text-foreground/70">Email</p>
                     <a href="mailto:contact@example.com" className="font-medium hover:text-primary transition-colors">
-                      contact@example.com
+                      bbalu0420@gmail.com
                     </a>
                   </div>
                 </div>
@@ -115,7 +115,7 @@ const Contact = () => {
                   <div>
                     <p className="text-sm text-foreground/70">Phone</p>
                     <a href="tel:+11234567890" className="font-medium hover:text-secondary transition-colors">
-                      +1 (123) 456-7890
+                      +91 7708210139
                     </a>
                   </div>
                 </div>
@@ -127,7 +127,7 @@ const Contact = () => {
                   <div>
                     <p className="text-sm text-foreground/70">Location</p>
                     <span className="font-medium">
-                      Remote - Worldwide
+                      Coimbatore
                     </span>
                   </div>
                 </div>

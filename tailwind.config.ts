@@ -72,6 +72,15 @@ export default {
 					"0%, 100%": { transform: "translateY(0)" },
 					"50%": { transform: "translateY(-20px)" },
 				},
+				"float-x": {
+					"0%, 100%": { transform: "translateX(0)" },
+					"50%": { transform: "translateX(-15px)" },
+				},
+				"float-rotate": {
+					"0%": { transform: "translateY(0) rotate(0deg)" },
+					"50%": { transform: "translateY(-15px) rotate(5deg)" },
+					"100%": { transform: "translateY(0) rotate(0deg)" },
+				},
 				"pulse-slow": {
 					"0%, 100%": { opacity: "1" },
 					"50%": { opacity: "0.7" },
@@ -84,15 +93,32 @@ export default {
 					"0%": { backgroundPosition: "0% 50%" },
 					"50%": { backgroundPosition: "100% 50%" },
 					"100%": { backgroundPosition: "0% 50%" },
+				},
+				"shimmer": {
+					"0%": { backgroundPosition: "200% 0" },
+					"100%": { backgroundPosition: "-200% 0" },
+				},
+				"blob": {
+					"0%, 100%": { 
+						borderRadius: "60% 40% 30% 70% / 60% 30% 70% 40%",
+					},
+					"50%": { 
+						borderRadius: "30% 60% 70% 40% / 50% 60% 30% 60%",
+					}
 				}
 			},
 			animation: {
 				"accordion-down": "accordion-down 0.2s ease-out",
 				"accordion-up": "accordion-up 0.2s ease-out",
 				"float": "float 6s ease-in-out infinite",
+				"float-x": "float-x 7s ease-in-out infinite",
+				"float-rotate": "float-rotate 10s ease-in-out infinite",
 				"pulse-slow": "pulse-slow 4s ease-in-out infinite",
 				"rotate-slow": "rotate-slow 12s linear infinite",
+				"rotate-reverse": "rotate-slow 15s linear infinite reverse",
 				"gradient-animation": "gradient-animation 15s ease infinite",
+				"shimmer": "shimmer 2s infinite",
+				"blob": "blob 7s infinite",
 			},
 			backgroundImage: {
 				'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',

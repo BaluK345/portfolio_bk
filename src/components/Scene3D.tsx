@@ -24,8 +24,8 @@ const Scene3D: React.FC<Scene3DProps> = ({ className }) => {
       const centerY = window.innerHeight / 2;
       
       // Calculate distance from center (normalized from -1 to 1)
-      targetRotationX = ((e.clientY - centerY) / centerY) * 10;
-      targetRotationY = ((e.clientX - centerX) / centerX) * 10;
+      targetRotationX = ((e.clientY - centerY) / centerY) * 15;
+      targetRotationY = ((e.clientX - centerX) / centerX) * 15;
     };
     
     const animate = () => {
@@ -58,32 +58,43 @@ const Scene3D: React.FC<Scene3DProps> = ({ className }) => {
         {/* 3D Grid background */}
         <div className="absolute inset-0 grid-bg opacity-70"></div>
         
-        {/* 3D floating elements */}
+        {/* 3D floating elements with enhanced animations */}
         <div className="preserve-3d absolute top-1/2 left-1/3 -translate-x-1/2 -translate-y-1/2">
           <div className="w-32 h-32 rounded-2xl bg-primary/20 backdrop-blur-md border border-primary/30 animate-float shadow-glow" 
-            style={{ transform: 'translateZ(40px)' }}></div>
+            style={{ transform: 'translateZ(40px)', animationDuration: '8s' }}></div>
         </div>
         <div className="preserve-3d absolute bottom-1/4 right-1/4">
           <div className="w-24 h-24 rounded-full bg-secondary/20 backdrop-blur-md border border-secondary/30 animate-float shadow-glow" 
-            style={{ animationDelay: '1s', transform: 'translateZ(80px)' }}></div>
+            style={{ animationDelay: '1s', transform: 'translateZ(80px)', animationDuration: '10s' }}></div>
         </div>
         <div className="preserve-3d absolute top-1/3 right-1/3">
           <div className="w-16 h-16 rounded-lg bg-white/10 backdrop-blur-md border border-white/20 animate-float" 
-            style={{ animationDelay: '1.5s', transform: 'translateZ(60px)' }}></div>
+            style={{ animationDelay: '1.5s', transform: 'translateZ(60px)', animationDuration: '7s' }}></div>
         </div>
         
-        {/* Additional floating particles */}
-        {Array.from({ length: 20 }).map((_, i) => (
+        {/* New floating elements */}
+        <div className="preserve-3d absolute top-2/3 left-1/4">
+          <div className="w-20 h-20 rounded-md bg-primary/15 backdrop-blur-md border border-primary/25 animate-float" 
+            style={{ animationDelay: '2s', transform: 'translateZ(90px) rotate(15deg)', animationDuration: '9s' }}></div>
+        </div>
+        <div className="preserve-3d absolute top-1/5 right-1/5">
+          <div className="w-28 h-28 rounded-3xl bg-secondary/15 backdrop-blur-md border border-secondary/25 animate-float" 
+            style={{ animationDelay: '0.5s', transform: 'translateZ(70px) rotate(-10deg)', animationDuration: '11s' }}></div>
+        </div>
+        
+        {/* Additional floating particles with more variations */}
+        {Array.from({ length: 30 }).map((_, i) => (
           <div 
             key={i}
             className="absolute rounded-full bg-white/20 animate-pulse-slow"
             style={{
-              width: `${Math.random() * 6 + 2}px`,
-              height: `${Math.random() * 6 + 2}px`,
+              width: `${Math.random() * 8 + 2}px`,
+              height: `${Math.random() * 8 + 2}px`,
               top: `${Math.random() * 100}%`,
               left: `${Math.random() * 100}%`,
               animationDelay: `${Math.random() * 5}s`,
-              transform: `translateZ(${Math.random() * 100}px)`
+              transform: `translateZ(${Math.random() * 120}px)`,
+              animationDuration: `${Math.random() * 4 + 3}s`
             }}
           ></div>
         ))}

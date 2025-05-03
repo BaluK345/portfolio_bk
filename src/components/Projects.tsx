@@ -3,53 +3,12 @@ import { useRef, useEffect } from 'react';
 import { ArrowRight, Github, ExternalLink } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Card3D from './Card3D';
-
-interface Project {
-  title: string;
-  description: string;
-  image: string;
-  tags: string[];
-  links: {
-    demo?: string;
-    code?: string;
-  };
-}
-
-const projects: Project[] = [
-  {
-    title: "AgriGenesis - UI Design",
-    description: "A user-friendly Figma app for farmers with crop management, weather updates, forums, and essential farming tools.",
-    image: "https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?q=80&w=1000&auto=format&fit=crop",
-    tags: ["Figma", "UI/UX", "Product Design"],
-    links: {
-      demo: "#",
-      code: "#"
-    }
-  },
-  {
-    title: "Sparks - Frontend Website",
-    description: "A responsive frontend website built with HTML, CSS, JavaScript, and Bootstrap, showcasing interactive elements and modern design.",
-    image: "https://images.unsplash.com/photo-1481887328591-3e277f9473dc?q=80&w=1000&auto=format&fit=crop",
-    tags: ["HTML", "CSS", "JavaScript", "Bootstrap"],
-    links: {
-      demo: "#",
-      code: "#"
-    }
-  },
-  {
-    title: "Food Waste Monitor",
-    description: "A website that tracks available food stock, identifies expired items, and presents data using trend analysis with an interactive design.",
-    image: "https://images.unsplash.com/photo-1488376739361-ed24c9beb6d0?q=80&w=1000&auto=format&fit=crop",
-    tags: ["React.js", "Django", "Machine Learning"],
-    links: {
-      demo: "#",
-      code: "#"
-    }
-  }
-];
+import { projects } from '@/data/projects';
+import { Link } from 'react-router-dom';
 
 const Projects = () => {
   const sectionRef = useRef<HTMLElement>(null);
+  const displayedProjects = projects.slice(0, 3);
   
   useEffect(() => {
     const section = sectionRef.current;
@@ -104,7 +63,7 @@ const Projects = () => {
         </div>
         
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          {projects.map((project, index) => (
+          {displayedProjects.map((project, index) => (
             <Card3D key={index} className="h-full overflow-hidden" depth={30}>
               <div data-animate className="opacity-0 translate-y-10 transition-all duration-700" style={{ transitionDelay: `${300 + index * 100}ms` }}>
                 <div className="relative h-48 overflow-hidden">
@@ -157,11 +116,13 @@ const Projects = () => {
           ))}
         </div>
         
-        <div data-animate className="mt-12 text-center opacity-0 translate-y-10 transition-all duration-700" style={{ transitionDelay: `${300 + projects.length * 100}ms` }}>
-          <Button className="rounded-full px-6 py-6">
-            View All Projects
-            <ArrowRight className="ml-2 h-5 w-5" />
-          </Button>
+        <div data-animate className="mt-12 text-center opacity-0 translate-y-10 transition-all duration-700" style={{ transitionDelay: `${300 + displayedProjects.length * 100}ms` }}>
+          <Link to="/projects">
+            <Button className="rounded-full px-6 py-6">
+              View All Projects
+              <ArrowRight className="ml-2 h-5 w-5" />
+            </Button>
+          </Link>
         </div>
       </div>
     </section>

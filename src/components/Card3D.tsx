@@ -6,9 +6,10 @@ interface Card3DProps {
   className?: string;
   children: React.ReactNode;
   depth?: number;
+  style?: React.CSSProperties;
 }
 
-const Card3D = ({ className, children, depth = 20 }: Card3DProps) => {
+const Card3D = ({ className, children, depth = 20, style }: Card3DProps) => {
   const [rotation, setRotation] = useState({ x: 0, y: 0 });
   const [isHovered, setIsHovered] = useState(false);
   const cardRef = useRef<HTMLDivElement>(null);
@@ -50,6 +51,7 @@ const Card3D = ({ className, children, depth = 20 }: Card3DProps) => {
       onMouseMove={handleMouseMove}
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
+      style={style}
     >
       <div 
         className="preserve-3d w-full h-full transition-transform duration-200"

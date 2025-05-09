@@ -17,8 +17,8 @@ export const projects: Project[] = [
     image: "https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?q=80&w=1000&auto=format&fit=crop",
     tags: ["Figma", "UI/UX", "Product Design"],
     links: {
-      demo: "#",
-      code: "#"
+      demo: "https://www.figma.com/proto/example-agri-genesis",
+      code: "https://github.com/baluk/agri-genesis"
     }
   },
   {
@@ -27,8 +27,8 @@ export const projects: Project[] = [
     image: "https://images.unsplash.com/photo-1481887328591-3e277f9473dc?q=80&w=1000&auto=format&fit=crop",
     tags: ["HTML", "CSS", "JavaScript", "Bootstrap"],
     links: {
-      demo: "#",
-      code: "#"
+      demo: "https://sparks-frontend.vercel.app",
+      code: "https://github.com/baluk/sparks-frontend"
     }
   },
   {
@@ -37,8 +37,8 @@ export const projects: Project[] = [
     image: "https://images.unsplash.com/photo-1488376739361-ed24c9beb6d0?q=80&w=1000&auto=format&fit=crop",
     tags: ["React.js", "Django", "Machine Learning"],
     links: {
-      demo: "#",
-      code: "#"
+      demo: "https://food-waste-monitor.vercel.app",
+      code: "https://github.com/baluk/food-waste-monitor"
     }
   },
   {
@@ -47,8 +47,8 @@ export const projects: Project[] = [
     image: "https://images.unsplash.com/photo-1585063395940-2a8496276b61?q=80&w=1000&auto=format&fit=crop",
     tags: ["IoT", "React Native", "Node.js", "MongoDB"],
     links: {
-      demo: "#",
-      code: "#"
+      demo: "https://smart-home-demo.vercel.app",
+      code: "https://github.com/baluk/smart-home-control"
     }
   },
   {
@@ -57,8 +57,8 @@ export const projects: Project[] = [
     image: "https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&w=1000&auto=format&fit=crop",
     tags: ["React.js", "Chart.js", "Firebase", "Redux"],
     links: {
-      demo: "#",
-      code: "#"
+      demo: "https://ecommerce-analytics-dashboard.vercel.app",
+      code: "https://github.com/baluk/ecommerce-analytics"
     }
   },
   {
@@ -67,8 +67,8 @@ export const projects: Project[] = [
     image: "https://images.unsplash.com/photo-1576678927484-cc907957088c?q=80&w=1000&auto=format&fit=crop",
     tags: ["React Native", "GraphQL", "AWS", "TypeScript"],
     links: {
-      demo: "#",
-      code: "#"
+      demo: "https://health-tracker-demo.vercel.app",
+      code: "https://github.com/baluk/health-tracker-app"
     }
   }
 ];

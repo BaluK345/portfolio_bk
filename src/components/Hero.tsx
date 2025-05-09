@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import Scene3D from './Scene3D';
 import { Avatar, AvatarImage, AvatarFallback } from '@/components/ui/avatar';
+import { Link } from 'react-router-dom';
 
 const Hero = () => {
   const textRef = useRef<HTMLDivElement>(null);
@@ -36,6 +37,14 @@ const Hero = () => {
     return () => window.removeEventListener('scroll', addInViewClass);
   }, []);
 
+  // Smooth scroll function
+  const scrollToSection = (sectionId: string) => {
+    const section = document.getElementById(sectionId);
+    if (section) {
+      section.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <section id="home" className="relative min-h-screen flex flex-col justify-center overflow-hidden pt-24 pb-12">
       {/* 3D Background Scene */}
@@ -64,11 +73,18 @@ const Hero = () => {
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4">
-                <Button className="rounded-full px-6 py-6 text-base group transition-all duration-300 hover:shadow-lg hover:shadow-primary/30">
+                <Button 
+                  className="rounded-full px-6 py-6 text-base group transition-all duration-300 hover:shadow-lg hover:shadow-primary/30"
+                  onClick={() => scrollToSection('projects')}
+                >
                   View My Work
                   <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                 </Button>
-                <Button variant="outline" className="glass rounded-full px-6 py-6 text-base hover:bg-primary/10 transition-all duration-300">
+                <Button 
+                  variant="outline" 
+                  className="glass rounded-full px-6 py-6 text-base hover:bg-primary/10 transition-all duration-300"
+                  onClick={() => scrollToSection('contact')}
+                >
                   Contact Me
                 </Button>
               </div>

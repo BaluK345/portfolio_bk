@@ -94,7 +94,10 @@ const Projects = () => {
                     {project.links.demo && (
                       <a 
                         href={project.links.demo}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="text-sm flex items-center text-foreground hover:text-primary transition-colors"
+                        aria-label={`View demo for ${project.title}`}
                       >
                         <ExternalLink className="h-4 w-4 mr-1" />
                         Demo
@@ -103,7 +106,10 @@ const Projects = () => {
                     {project.links.code && (
                       <a 
                         href={project.links.code}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="text-sm flex items-center text-foreground hover:text-primary transition-colors"
+                        aria-label={`View code for ${project.title}`}
                       >
                         <Github className="h-4 w-4 mr-1" />
                         Code

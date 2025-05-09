@@ -69,60 +69,77 @@ const AllProjects = () => {
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {displayedProjects.map((project, index) => (
-              <Card3D 
-                key={index} 
-                className="h-full overflow-hidden opacity-0 animate-fade-in" 
-                depth={30}
-                style={{ animationDelay: `${index * 100}ms` }}
-              >
-                <div className="h-full">
-                  <div className="relative h-48 overflow-hidden">
-                    <div className="absolute inset-0 bg-gradient-to-b from-transparent to-background/90 z-10"></div>
-                    <img 
-                      src={project.image} 
-                      alt={project.title}
-                      className="w-full h-full object-cover object-center"
-                    />
-                  </div>
-                  
-                  <div className="p-6">
-                    <div className="flex flex-wrap gap-2 mb-4">
-                      {project.tags.map((tag, tagIndex) => (
-                        <span 
-                          key={tagIndex}
-                          className="text-xs py-1 px-2 rounded-full bg-primary/10 text-primary/90"
-                        >
-                          {tag}
-                        </span>
-                      ))}
+              <div key={index} className="flex flex-col">
+                <Card3D 
+                  className="h-full overflow-hidden opacity-0 animate-fade-in mb-4" 
+                  depth={30}
+                  style={{ animationDelay: `${index * 100}ms` }}
+                >
+                  <div className="h-full">
+                    <div className="relative h-48 overflow-hidden">
+                      <div className="absolute inset-0 bg-gradient-to-b from-transparent to-background/90 z-10"></div>
+                      <img 
+                        src={project.image} 
+                        alt={project.title}
+                        className="w-full h-full object-cover object-center"
+                      />
                     </div>
                     
-                    <h3 className="text-xl font-bold mb-2">{project.title}</h3>
-                    <p className="text-foreground/70 text-sm mb-4">{project.description}</p>
-                    
-                    <div className="flex items-center gap-3 mt-auto pt-2">
-                      {project.links.demo && (
-                        <a 
-                          href={project.links.demo}
-                          className="text-sm flex items-center text-foreground hover:text-primary transition-colors"
-                        >
-                          <ExternalLink className="h-4 w-4 mr-1" />
-                          Demo
-                        </a>
-                      )}
-                      {project.links.code && (
-                        <a 
-                          href={project.links.code}
-                          className="text-sm flex items-center text-foreground hover:text-primary transition-colors"
-                        >
-                          <Github className="h-4 w-4 mr-1" />
-                          Code
-                        </a>
-                      )}
+                    <div className="p-6">
+                      <div className="flex flex-wrap gap-2 mb-4">
+                        {project.tags.map((tag, tagIndex) => (
+                          <span 
+                            key={tagIndex}
+                            className="text-xs py-1 px-2 rounded-full bg-primary/10 text-primary/90"
+                          >
+                            {tag}
+                          </span>
+                        ))}
+                      </div>
+                      
+                      <h3 className="text-xl font-bold mb-2">{project.title}</h3>
+                      <p className="text-foreground/70 text-sm mb-4">{project.description}</p>
                     </div>
                   </div>
+                </Card3D>
+                
+                {/* Separate buttons outside the card */}
+                <div className="flex items-center gap-3 justify-center opacity-0 animate-fade-in" 
+                  style={{ animationDelay: `${index * 100 + 100}ms` }}>
+                  {project.links.demo && (
+                    <a 
+                      href={project.links.demo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-1/2"
+                    >
+                      <Button 
+                        variant="secondary"
+                        className="w-full flex items-center justify-center"
+                      >
+                        <ExternalLink className="h-4 w-4 mr-1" />
+                        Demo
+                      </Button>
+                    </a>
+                  )}
+                  {project.links.code && (
+                    <a 
+                      href={project.links.code}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-1/2"
+                    >
+                      <Button 
+                        variant="outline"
+                        className="w-full flex items-center justify-center"
+                      >
+                        <Github className="h-4 w-4 mr-1" />
+                        Code
+                      </Button>
+                    </a>
+                  )}
                 </div>
-              </Card3D>
+              </div>
             ))}
           </div>
         </div>

@@ -57,9 +57,9 @@ const Contact = () => {
     
     // Replace these with your EmailJS service details
     // Sign up at https://www.emailjs.com/
-    const serviceId = 'YOUR_EMAILJS_SERVICE_ID';
-    const templateId = 'YOUR_EMAILJS_TEMPLATE_ID';
-    const userId = 'YOUR_EMAILJS_USER_ID';
+    const serviceId = 'service_oxrqznc';
+    const templateId = 'template_nr849nm';
+    const userId = 'QFomWEQf-92s1FvVn';
     
     const templateParams = {
       from_name: name,

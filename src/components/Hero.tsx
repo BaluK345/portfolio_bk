@@ -99,7 +99,7 @@ const Hero = () => {
                     <span className="text-xs">M</span>
                   </a>
                   <a
-                    href="https://linkedin.com"
+                    href="https://www.linkedin.com/in/baluk88/"
                     target="_blank" 
                     rel="noopener noreferrer"
                     className="flex items-center justify-center w-10 h-10 rounded-full glass border border-foreground/10 hover:border-primary/50 transition-all hover:scale-110 hover:shadow-glow"
@@ -107,7 +107,7 @@ const Hero = () => {
                     <span className="text-xs">L</span>
                   </a>
                   <a
-                    href="https://github.com"
+                    href="https://github.com/BaluK345"
                     target="_blank" 
                     rel="noopener noreferrer"
                     className="flex items-center justify-center w-10 h-10 rounded-full glass border border-foreground/10 hover:border-primary/50 transition-all hover:scale-110 hover:shadow-glow"

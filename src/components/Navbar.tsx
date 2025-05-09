@@ -49,7 +49,7 @@ const Navbar = () => {
             
             {/* Profile image */}
             <img 
-              src="https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" 
+              src="/src/Images/myimage.jpeg" 
               alt="Balu K" 
               className={cn(
                 "object-cover h-full w-full transition-all duration-700",

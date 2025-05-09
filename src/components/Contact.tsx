@@ -4,7 +4,8 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Mail, Phone, MapPin, Send } from 'lucide-react';
-import { useToast } from '@/components/ui/use-toast';
+import { useToast } from '@/hooks/use-toast';
+import emailjs from 'emailjs-com';
 
 const Contact = () => {
   const [name, setName] = useState('');
@@ -13,6 +14,7 @@ const Contact = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   
   const sectionRef = useRef<HTMLElement>(null);
+  const formRef = useRef<HTMLFormElement>(null);
   const { toast } = useToast();
   
   useEffect(() => {
@@ -51,19 +53,45 @@ const Contact = () => {
     e.preventDefault();
     setIsSubmitting(true);
     
-    // Simulate form submission
-    setTimeout(() => {
-      toast({
-        title: "Message sent successfully!",
-        description: "I'll get back to you as soon as possible.",
-        duration: 5000,
+    if (!formRef.current) return;
+    
+    // Replace these with your EmailJS service details
+    // Sign up at https://www.emailjs.com/
+    const serviceId = 'YOUR_EMAILJS_SERVICE_ID';
+    const templateId = 'YOUR_EMAILJS_TEMPLATE_ID';
+    const userId = 'YOUR_EMAILJS_USER_ID';
+    
+    const templateParams = {
+      from_name: name,
+      from_email: email,
+      to_name: 'Balu K',
+      message: message,
+      reply_to: email,
+    };
+    
+    emailjs.send(serviceId, templateId, templateParams, userId)
+      .then((response) => {
+        toast({
+          title: "Message sent successfully!",
+          description: "I'll get back to you as soon as possible.",
+          duration: 5000,
+        });
+        
+        setName('');
+        setEmail('');
+        setMessage('');
+        setIsSubmitting(false);
+      })
+      .catch((error) => {
+        console.error('Failed to send email:', error);
+        toast({
+          title: "Failed to send message",
+          description: "Please try again later or contact me directly via email.",
+          variant: "destructive",
+          duration: 5000,
+        });
+        setIsSubmitting(false);
       });
-      
-      setName('');
-      setEmail('');
-      setMessage('');
-      setIsSubmitting(false);
-    }, 1500);
   };
   
   return (
@@ -102,7 +130,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-sm text-foreground/70">Email</p>
-                    <a href="mailto:contact@example.com" className="font-medium hover:text-primary transition-colors">
+                    <a href="mailto:bbalu0420@gmail.com" className="font-medium hover:text-primary transition-colors">
                       bbalu0420@gmail.com
                     </a>
                   </div>
@@ -114,7 +142,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-sm text-foreground/70">Phone</p>
-                    <a href="tel:+11234567890" className="font-medium hover:text-secondary transition-colors">
+                    <a href="tel:+91 7708210139" className="font-medium hover:text-secondary transition-colors">
                       +91 7708210139
                     </a>
                   </div>
@@ -154,7 +182,7 @@ const Contact = () => {
             <div className="bg-card rounded-xl border border-border/50 p-6 md:p-8">
               <h3 className="text-xl font-bold mb-6">Send a Message</h3>
               
-              <form onSubmit={handleSubmit} className="space-y-5">
+              <form ref={formRef} onSubmit={handleSubmit} className="space-y-5">
                 <div className="grid grid-cols-1 gap-5">
                   <div>
                     <label htmlFor="name" className="block text-sm font-medium mb-2">

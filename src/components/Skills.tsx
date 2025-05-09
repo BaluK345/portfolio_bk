@@ -1,9 +1,8 @@
-
 import { useRef, useEffect, useState } from 'react';
 
 interface Skill {
   name: string;
-  level: number; // 0-100
+  level: number; // 0-100, still kept for potential future use
   color: string;
 }
 
@@ -59,7 +58,6 @@ const SkillBar = ({ skill, delay }: { skill: Skill; delay: number }) => {
     <div ref={barRef} className="mb-6">
       <div className="flex justify-between items-center mb-1">
         <span className="text-sm font-medium">{skill.name}</span>
-        <span className="text-xs text-foreground/70">{skill.level}%</span>
       </div>
       <div className="h-2 bg-foreground/10 rounded-full overflow-hidden">
         <div 

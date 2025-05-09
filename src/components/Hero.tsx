@@ -1,15 +1,23 @@
 
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Button } from '@/components/ui/button';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Upload } from 'lucide-react';
 import Scene3D from './Scene3D';
 import { Avatar, AvatarImage, AvatarFallback } from '@/components/ui/avatar';
 
 const Hero = () => {
   const textRef = useRef<HTMLDivElement>(null);
   const avatarRef = useRef<HTMLDivElement>(null);
+  const [avatarImage, setAvatarImage] = useState<string | null>(null);
+  const fileInputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
+    // Check if there's a saved image in localStorage
+    const savedImage = localStorage.getItem('userAvatarImage');
+    if (savedImage) {
+      setAvatarImage(savedImage);
+    }
+
     const textElement = textRef.current;
     const avatarElement = avatarRef.current;
     if (!textElement || !avatarElement) return;
@@ -35,6 +43,23 @@ const Hero = () => {
     window.addEventListener('scroll', addInViewClass);
     return () => window.removeEventListener('scroll', addInViewClass);
   }, []);
+
+  const handleImageUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (file) {
+      const reader = new FileReader();
+      reader.onload = (event) => {
+        const imageData = event.target?.result as string;
+        setAvatarImage(imageData);
+        localStorage.setItem('userAvatarImage', imageData);
+      };
+      reader.readAsDataURL(file);
+    }
+  };
+
+  const triggerFileInput = () => {
+    fileInputRef.current?.click();
+  };
 
   return (
     <section id="home" className="relative min-h-screen flex flex-col justify-center overflow-hidden pt-24 pb-12">
@@ -115,16 +140,35 @@ const Hero = () => {
                   ref={avatarRef} 
                   className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 md:w-60 md:h-60 rounded-full 
                   bg-gradient-to-b from-black to-background border border-white/10 flex items-center justify-center shadow-glow
-                  scale-0 rotate-12 transition-all duration-700 ease-out overflow-hidden"
+                  scale-0 rotate-12 transition-all duration-700 ease-out overflow-hidden group"
+                  onClick={triggerFileInput}
                 >
                   <Avatar className="w-full h-full">
-                    <AvatarImage
-                      src="https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3"
-                      alt="Balu K"
-                      className="object-cover hover:scale-110 transition-transform duration-500"
-                    />
+                    {avatarImage ? (
+                      <AvatarImage
+                        src={avatarImage}
+                        alt="User Avatar"
+                        className="object-cover hover:scale-110 transition-transform duration-500"
+                      />
+                    ) : (
+                      <AvatarImage
+                        src="https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3"
+                        alt="Balu K"
+                        className="object-cover hover:scale-110 transition-transform duration-500"
+                      />
+                    )}
                     <AvatarFallback className="text-4xl font-bold">BK</AvatarFallback>
                   </Avatar>
+                  <div className="opacity-0 group-hover:opacity-100 absolute inset-0 bg-black/50 flex items-center justify-center transition-opacity duration-300">
+                    <Upload className="w-10 h-10 text-white" />
+                  </div>
+                  <input
+                    type="file"
+                    ref={fileInputRef}
+                    accept="image/*"
+                    onChange={handleImageUpload}
+                    className="hidden"
+                  />
                 </div>
               </div>
             </div>

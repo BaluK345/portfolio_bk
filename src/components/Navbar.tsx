@@ -66,7 +66,7 @@ const Navbar = () => {
             
             {/* Profile image */}
             <img 
-              src="/src/Images/myimage.jpeg" 
+              src="./src/Images/myimage.jpeg" 
               alt="Balu K" 
               className={cn(
                 "object-cover h-full w-full transition-all duration-700",

@@ -135,7 +135,7 @@ const Hero = () => {
                 >
                   <Avatar className="w-full h-full">
                     <AvatarImage
-                      src="../src/Images/myimage.jpeg"
+                      src="./src/Images/myimage.jpeg"
                       alt="Balu K"
                       className="object-cover hover:scale-110 transition-transform duration-500"
                     />

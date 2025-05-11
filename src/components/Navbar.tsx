@@ -27,7 +27,7 @@ const Navbar = () => {
     const link = document.createElement('a');
     
     // Set the download path (using a placeholder CV path - replace with your actual CV file)
-    link.href = '/src/assets/Balu_K_Resume.pdf';
+    link.href = '/src/Images/Resume_bk.pdf';
     
     // Set the download attribute with filename
     link.download = 'Balu_K_Resume.pdf';
@@ -114,10 +114,10 @@ const Navbar = () => {
           <a href="mailto:bbalub420@gmail.com" className="text-foreground/70 hover:text-foreground transition-colors hover:scale-110 duration-300">
             <Mail className="h-5 w-5" />
           </a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-foreground transition-colors hover:scale-110 duration-300">
+          <a href="https://www.linkedin.com/in/baluk88/" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-foreground transition-colors hover:scale-110 duration-300">
             <Linkedin className="h-5 w-5" />
           </a>
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-foreground transition-colors hover:scale-110 duration-300">
+          <a href="https://github.com/BaluK345" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-foreground transition-colors hover:scale-110 duration-300">
             <Github className="h-5 w-5" />
           </a>
           <Button 

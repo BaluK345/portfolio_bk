@@ -3,7 +3,7 @@ import { useState, useRef, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
-import { Mail, Phone, MapPin, Send } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, Github, Linkedin } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import emailjs from 'emailjs-com';
 
@@ -165,15 +165,28 @@ const Contact = () => {
             <div data-animate className="opacity-0 translate-y-10 transition-all duration-700 delay-400">
               <h3 className="text-xl font-bold mb-4">Connect With Me</h3>
               <div className="flex gap-4">
-                {['github', 'linkedin', 'instagram'].map((social) => (
-                  <a
-                    key={social}
-                    href={`#${social}`}
-                    className="flex items-center justify-center w-10 h-10 rounded-full glass border border-foreground/10 hover:border-primary/50 transition-all"
-                  >
-                    <span className="capitalize text-xs">{social[0]}</span>
-                  </a>
-                ))}
+                <a
+                  href="https://github.com/baluk1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-center w-10 h-10 rounded-full glass border border-foreground/10 hover:border-primary/50 hover:bg-primary/10 transition-all"
+                >
+                  <Github className="h-5 w-5" />
+                </a>
+                <a
+                  href="https://linkedin.com/in/balu-k"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-center w-10 h-10 rounded-full glass border border-foreground/10 hover:border-primary/50 hover:bg-primary/10 transition-all"
+                >
+                  <Linkedin className="h-5 w-5" />
+                </a>
+                <a
+                  href="mailto:bbalu0420@gmail.com"
+                  className="flex items-center justify-center w-10 h-10 rounded-full glass border border-foreground/10 hover:border-primary/50 hover:bg-primary/10 transition-all"
+                >
+                  <Mail className="h-5 w-5" />
+                </a>
               </div>
             </div>
           </div>

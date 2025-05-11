@@ -21,6 +21,23 @@ const Navbar = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, [scrolled]);
 
+  // Function to handle CV download
+  const handleDownloadCV = () => {
+    // Create a link element
+    const link = document.createElement('a');
+    
+    // Set the download path (using a placeholder CV path - replace with your actual CV file)
+    link.href = '/src/assets/Balu_K_Resume.pdf';
+    
+    // Set the download attribute with filename
+    link.download = 'Balu_K_Resume.pdf';
+    
+    // Append link to body, click it, and remove it
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
+
   return (
     <header 
       className={cn(
@@ -103,7 +120,11 @@ const Navbar = () => {
           <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-foreground transition-colors hover:scale-110 duration-300">
             <Github className="h-5 w-5" />
           </a>
-          <Button variant="outline" className="glass border-primary/20 hover:border-primary/40 text-sm ml-2 hover:shadow-glow transition-all duration-300">
+          <Button 
+            variant="outline" 
+            onClick={handleDownloadCV}
+            className="glass border-primary/20 hover:border-primary/40 text-sm ml-2 hover:shadow-glow transition-all duration-300"
+          >
             Download CV
           </Button>
         </div>

@@ -6,6 +6,7 @@ import Scene3D from './Scene3D';
 import { Avatar, AvatarImage, AvatarFallback } from '@/components/ui/avatar';
 import { Link } from 'react-router-dom';
 
+
 const Hero = () => {
   const textRef = useRef<HTMLDivElement>(null);
   const avatarRef = useRef<HTMLDivElement>(null);
@@ -135,7 +136,7 @@ const Hero = () => {
                 >
                   <Avatar className="w-full h-full">
                     <AvatarImage
-                      src="./src/Images/myimage.jpeg"
+                      src="public/myimage.jpeg"
                       alt="Balu K"
                       className="object-cover hover:scale-110 transition-transform duration-500"
                     />

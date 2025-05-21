@@ -27,7 +27,7 @@ const Navbar = () => {
     const link = document.createElement('a');
     
     // Set the download path (using a placeholder CV path - replace with your actual CV file)
-    link.href = '/src/Images/Resume_bk.pdf';
+    link.href = '/Resume_bk.pdf';
     
     // Set the download attribute with filename
     link.download = 'Balu_K_Resume.pdf';
@@ -66,7 +66,7 @@ const Navbar = () => {
             
             {/* Profile image */}
             <img 
-              src="./src/Images/myimage.jpeg" 
+              src="public/myimage.jpeg"
               alt="Balu K" 
               className={cn(
                 "object-cover h-full w-full transition-all duration-700",

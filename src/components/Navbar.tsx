@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { Github, Linkedin, Mail } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import myImage from '/public/myimage.jpeg';
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -66,7 +67,7 @@ const Navbar = () => {
             
             {/* Profile image */}
             <img 
-              src="public/myimage.jpeg"
+              src={myImage}
               alt="Balu K" 
               className={cn(
                 "object-cover h-full w-full transition-all duration-700",

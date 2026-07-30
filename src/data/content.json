@@ -1,0 +1,280 @@
+{
+  "skills": [
+    {
+      "name": "HTML",
+      "logo": "https://skillicons.dev/icons?i=html",
+      "category": "Frontend",
+      "proficiency": 90
+    },
+    {
+      "name": "CSS",
+      "logo": "https://skillicons.dev/icons?i=css",
+      "category": "Frontend",
+      "proficiency": 85
+    },
+    {
+      "name": "JavaScript",
+      "logo": "https://skillicons.dev/icons?i=js",
+      "category": "Frontend",
+      "proficiency": 80
+    },
+    {
+      "name": "TypeScript",
+      "logo": "https://skillicons.dev/icons?i=ts",
+      "category": "Frontend",
+      "proficiency": 75
+    },
+    {
+      "name": "React",
+      "logo": "https://skillicons.dev/icons?i=react",
+      "category": "Frontend",
+      "proficiency": 85
+    },
+    {
+      "name": "Tailwind",
+      "logo": "https://skillicons.dev/icons?i=tailwind",
+      "category": "Frontend",
+      "proficiency": 80
+    },
+    {
+      "name": "Bootstrap",
+      "logo": "https://skillicons.dev/icons?i=bootstrap",
+      "category": "Frontend",
+      "proficiency": 70
+    },
+    {
+      "name": "Node.js",
+      "logo": "https://skillicons.dev/icons?i=nodejs",
+      "category": "Backend",
+      "proficiency": 75
+    },
+    {
+      "name": "Python",
+      "logo": "https://skillicons.dev/icons?i=python",
+      "category": "Backend",
+      "proficiency": 70
+    },
+    {
+      "name": "FastAPI",
+      "logo": "https://skillicons.dev/icons?i=fastapi",
+      "category": "Backend",
+      "proficiency": 65
+    },
+    {
+      "name": "MongoDB",
+      "logo": "https://skillicons.dev/icons?i=mongodb",
+      "category": "Backend",
+      "proficiency": 70
+    },
+    {
+      "name": "Firebase",
+      "logo": "https://skillicons.dev/icons?i=firebase",
+      "category": "Backend",
+      "proficiency": 75
+    },
+    {
+      "name": "Flutter",
+      "logo": "https://skillicons.dev/icons?i=flutter",
+      "category": "Mobile",
+      "proficiency": 70
+    },
+    {
+      "name": "Dart",
+      "logo": "https://skillicons.dev/icons?i=dart",
+      "category": "Mobile",
+      "proficiency": 65
+    },
+    {
+      "name": "TensorFlow",
+      "logo": "https://skillicons.dev/icons?i=tensorflow",
+      "category": "AI/ML",
+      "proficiency": 60
+    },
+    {
+      "name": "Sci-Kit",
+      "logo": "https://skillicons.dev/icons?i=sklearn",
+      "category": "AI/ML",
+      "proficiency": 65
+    },
+    {
+      "name": "Java",
+      "logo": "https://skillicons.dev/icons?i=java",
+      "category": "AI/ML",
+      "proficiency": 55
+    },
+    {
+      "name": "PydanticAI",
+      "logo": "https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/pydanticai-color.png",
+      "category": "AI Frameworks",
+      "proficiency": 40
+    },
+    {
+      "name": "Langchain",
+      "logo": "https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/langchain-color.png",
+      "category": "AI Frameworks",
+      "proficiency": 45
+    },
+    {
+      "name": "Langgraph",
+      "logo": "https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/langgraph-color.png",
+      "category": "AI Frameworks",
+      "proficiency": 40
+    },
+    {
+      "name": "Langsmith",
+      "logo": "https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/langsmith-color.png",
+      "category": "AI Frameworks",
+      "proficiency": 105
+    },
+    {
+      "name": "CrewAI",
+      "logo": "https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/crewai-color.png",
+      "category": "AI Frameworks",
+      "proficiency": 35
+    },
+    {
+      "name": "Git",
+      "logo": "https://skillicons.dev/icons?i=git",
+      "category": "Tools",
+      "proficiency": 85
+    },
+    {
+      "name": "VS Code",
+      "logo": "https://skillicons.dev/icons?i=vscode",
+      "category": "Tools",
+      "proficiency": 90
+    },
+    {
+      "name": "Postman",
+      "logo": "https://skillicons.dev/icons?i=postman",
+      "category": "Tools",
+      "proficiency": 75
+    },
+    {
+      "name": "Figma",
+      "logo": "https://skillicons.dev/icons?i=figma",
+      "category": "Tools",
+      "proficiency": 70
+    },
+    {
+      "name": "Docker",
+      "logo": "https://skillicons.dev/icons?i=docker",
+      "category": "Tools",
+      "proficiency": 50
+    },
+    {
+      "name": "Linux",
+      "logo": "https://skillicons.dev/icons?i=linux",
+      "category": "Tools",
+      "proficiency": 60
+    },
+    {
+      "name": "HuggingFace",
+      "logo": "https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/huggingface-color.png",
+      "category": "Tools",
+      "proficiency": 100
+    },
+    {
+      "name": "Ollama",
+      "logo": "https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/ollama.png",
+      "category": "AI/ML",
+      "proficiency": 100
+    },
+    {
+      "name": "GitHub",
+      "logo": "https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/github.png",
+      "category": "Tools",
+      "proficiency": 65
+    },
+    {
+      "name": "N8N",
+      "logo": "https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/n8n-color.png",
+      "category": "Tools",
+      "proficiency": 55
+    },
+    {
+      "name": "Gradio",
+      "logo": "https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/gradio-color.png",
+      "category": "Frontend",
+      "proficiency": 88
+    },
+    {
+      "name": "Supabase",
+      "logo": "data:image/png;base64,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",
+      "category": "Backend",
+      "proficiency": 44
+    }
+  ],
+  "projects": [
+    {
+      "name": "MindKraft '25 - An Event Site",
+      "description": "Worked in building a Entire Fully functional event site for our University, with functionalities of Authentication,Authorization and integrating Payment API",
+      "image": "/Mk.png",
+      "githubUrl": "https://github.com/dharshan-kumarj/Mindkraft25_Frontend"
+    },
+    {
+      "name": "Music Genre Classification with CNN",
+      "description": "A machine learning model for classifying music genres based on audio features. This repository contains the code and resources for building, training, and evaluating the model using TensorFlow and scikit-learn. It aims to predict the genre of music from raw audio data, providing a practical solution for music classification.",
+      "image": "/Music-genre.png",
+      "githubUrl": "https://github.com/ronnie-allen/Music-Genre-Classification-with-CNN"
+    },
+    {
+      "name": "Water Potability Prediction with Ensemble Learning",
+      "description": "A simple weather forecasting application built with React. Displays current weather data using an API and shows a 7-day forecast with hourly intervals.",
+      "image": "/potability.png",
+      "githubUrl": "https://github.com/ronnie-allen/Water-Predictor-Backend"
+    },
+    {
+      "name": "Patient Monitoring System for Hospitals",
+      "description": "The Patient Monitoring System is an AI-driven platform designed to help hospitals efficiently track and monitor their patients by analyzing lab reports. Hospitals can upload patient lab reports through an admin portal, and the system will automatically retrieve relevant data to generate a detailed report.",
+      "image": "/PMS.png",
+      "githubUrl": "https://github.com/ronnie-allen/PMS-Intel_OneAPI_Hackathon"
+    },
+    {
+      "name": "Hoodigo - An E-Commerce website ",
+      "description": "Hoodigo is a frontend website project built using HTML, CSS, JavaScript, and Bootstrap, aimed at practicing and showcasing modern web design skills. It features responsive layouts, interactive components, and a clean design structure.",
+      "image": "/Hoodigo.png",
+      "githubUrl": "https://github.com/ronnie-allen/hoodigo-website"
+    },
+    {
+      "name": "CropAI - Crop Recommendation & Yield Prediction System",
+      "description": "This project uses machine learning models to help farmers make smarter agricultural decisions. It predicts the best crop to grow based on soil, weather, and environmental factors, and estimates the expected yield in tons per hectare. We used two real-world datasets and trained Random Forest models — one for crop classification and another for yield regression.",
+      "image": "/CropAI.png",
+      "githubUrl": "https://github.com/ronnie-allen/Crop-and-Yield-Prediction"
+    },
+    {
+      "name": "UNISCAN - Smart Attendance System",
+      "image": "/uniscan.png",
+      "githubUrl": "https://github.com/ronnie-allen/UNISCAN-Face_recognition",
+      "description": "This project implements a face recognition-based attendance system with barcode verification for IoT applications. It uses computer vision to recognize faces from a webcam feed and scans barcodes (QR codes) for verification, logging attendance timestamps to an Excel spreadsheet."
+    },
+    {
+      "name": "BlogRelay - Blog Writer Agent",
+      "image": "/blogrelay.png",
+      "githubUrl": "https://github.com/ronnie-allen/BlogRelay",
+      "description": "an agent designed to take a simple topic and turn it into a complete, polished blog through an end-to-end automated workflow.\nIt uses FastAPI, Mistral AI (via OpenRouter), a CrewAI-style agent architecture, and an interactive email-based review loop via the Gmail API."
+    }
+  ],
+  "blogs": [
+    {
+      "title": "Why Every Developer Should Learn Markdown (And Why Many Still Struggle With It)",
+      "url": "https://medium.com/@ronnieallen2005/why-every-developer-should-learn-markdown-and-why-many-still-struggle-with-it-fac9c8e91ccc",
+      "image": "https://miro.medium.com/v2/resize:fit:720/format:webp/1*5XvsEOBDs9sKu17k3mX0rg.gif"
+    },
+    {
+      "title": "The Rise of AI Agents — How They Work and What’s Next",
+      "url": "https://medium.com/@ronnieallen2005/the-rise-of-ai-agents-how-they-work-and-whats-next-8cba469abfd0",
+      "image": "https://miro.medium.com/v2/resize:fit:720/format:webp/0*G2QEzYpAoIAyRyRw"
+    },
+    {
+      "title": "Can O3 Mini Compete? A Brutally Honest Look at DeepSeek R1’s Power",
+      "url": "https://medium.com/@ronnieallen2005/is-deepseek-r1-the-ultimate-reasoning-machine-over-o3-mini-e740e8a92bcb",
+      "image": "https://miro.medium.com/v2/resize:fit:1100/format:webp/1*cWNER1Bf85H2nrvNVJoLcg.png"
+    },
+    {
+      "title": "A Beginner’s Guide to Installing and Exploring ORB-SLAM3: Unlocking the Power of Real-Time Localization & Mapping",
+      "url": "https://medium.com/@ronnieallen2005/a-beginners-guide-to-installing-and-exploring-orb-slam3-0ef6b0f7e3fc",
+      "image": "https://miro.medium.com/v2/resize:fit:720/format:webp/1*qJMDatUhkbIh4LSuKCUsyg.png"
+    }
+  ]
+}

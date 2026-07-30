@@ -1,12 +1,19 @@
-
 import { useEffect, useRef } from 'react';
 import { Button } from '@/components/ui/button';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Sparkles, Code, Cpu, Github, Linkedin, Mail, FileText } from 'lucide-react';
 import Scene3D from './Scene3D';
+import Hero3DCanvas from './Hero3DCanvas';
+import TypewriterText from './TypewriterText';
 import { Avatar, AvatarImage, AvatarFallback } from '@/components/ui/avatar';
-import myImage from '/public/myimage.jpeg';
-import { Link } from 'react-router-dom';
 
+const myImage = '/myimage.jpeg';
+
+const heroPhrases = [
+  "Full-Stack Developer",
+  "AI & Data Science Specialist",
+  "Flutter Mobile Engineer",
+  "Creative Problem Solver"
+];
 
 const Hero = () => {
   const textRef = useRef<HTMLDivElement>(null);
@@ -23,23 +30,18 @@ const Hero = () => {
         textElement.classList.add('opacity-100', 'translate-y-0');
         textElement.classList.remove('opacity-0', 'translate-y-10');
         
-        // Add animation to avatar with delay
         setTimeout(() => {
           avatarElement.classList.add('scale-100', 'rotate-0');
           avatarElement.classList.remove('scale-0', 'rotate-12');
-        }, 500);
+        }, 300);
       }
     };
 
-    // Run once on load
     addInViewClass();
-
-    // Set up scroll listener
     window.addEventListener('scroll', addInViewClass);
     return () => window.removeEventListener('scroll', addInViewClass);
   }, []);
 
-  // Smooth scroll function
   const scrollToSection = (sectionId: string) => {
     const section = document.getElementById(sectionId);
     if (section) {
@@ -49,100 +51,128 @@ const Hero = () => {
 
   return (
     <section id="home" className="relative min-h-screen flex flex-col justify-center overflow-hidden pt-24 pb-12">
-      {/* 3D Background Scene */}
-      <div className="absolute inset-0 z-0 pointer-events-none">
+      {/* CSS 3D Scene Layer */}
+      <div className="absolute inset-0 z-0 pointer-events-none opacity-40">
         <Scene3D />
       </div>
-      
+
       <div className="container relative z-10 mx-auto px-4">
-        <div className="flex flex-col md:flex-row items-center">
-          <div className="w-full md:w-1/2">
+        <div className="flex flex-col lg:flex-row items-center gap-12">
+          {/* Hero Left Content */}
+          <div className="w-full lg:w-1/2">
             <div 
               ref={textRef}
-              className="transition-all duration-1000 delay-300 opacity-0 translate-y-10"
+              className="transition-all duration-1000 delay-200 opacity-0 translate-y-10"
             >
-              <span className="inline-block py-1 px-3 rounded-full bg-primary/10 border border-primary/20 text-sm mb-4 animate-pulse-slow">
-                Full-Stack Developer & AI Specialist
-              </span>
+              {/* Badge */}
+              <div className="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-primary/15 border border-primary/30 text-sm mb-6 backdrop-blur-md shadow-glow">
+                <Sparkles className="w-4 h-4 text-primary animate-spin-slow" />
+                <span className="text-primary-foreground font-medium">Hello, I'm Balu K</span>
+              </div>
               
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+              {/* Name & Typewriter Title */}
+              <h1 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold mb-4 tracking-tight">
                 BALU <span className="gradient-text">K</span>
               </h1>
               
-              <p className="text-foreground/70 text-lg mb-8 max-w-lg">
-                Building innovative web applications, mobile solutions, and data science projects 
-                with AI-driven technologies and intuitive user interfaces.
+              <div className="text-xl sm:text-2xl lg:text-3xl font-bold text-cyan-400 mb-6 h-10 flex items-center">
+                <TypewriterText phrases={heroPhrases} typingSpeed={80} deletingSpeed={40} delayBetweenPhrases={2200} />
+              </div>
+              
+              <p className="text-foreground/80 text-lg mb-8 max-w-xl leading-relaxed">
+                Pursuing B.Tech in Artificial Intelligence & Data Science at Karunya. Building intelligent web apps, mobile software, and machine learning models with interactive 3D interfaces.
               </p>
               
-              <div className="flex flex-col sm:flex-row gap-4">
+              {/* CTAs */}
+              <div className="flex flex-wrap items-center gap-4 mb-10">
                 <Button 
-                  className="rounded-full px-6 py-6 text-base group transition-all duration-300 hover:shadow-lg hover:shadow-primary/30"
+                  className="rounded-full px-8 py-7 text-base font-semibold group transition-all duration-300 shadow-glow hover:scale-105"
                   onClick={() => scrollToSection('projects')}
                 >
-                  View My Work
+                  Explore Work
                   <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                 </Button>
+                
                 <Button 
                   variant="outline" 
-                  className="glass rounded-full px-6 py-6 text-base hover:bg-primary/10 transition-all duration-300"
+                  className="glass-3d rounded-full px-8 py-7 text-base font-medium hover:bg-white/10 transition-all duration-300 hover:scale-105"
                   onClick={() => scrollToSection('contact')}
                 >
                   Contact Me
                 </Button>
               </div>
 
-              <div className="mt-12 flex items-center gap-6">
-                <div className="h-px flex-grow bg-foreground/10"></div>
-                <div className="flex items-center gap-4">
+              {/* Social Quick-Links & Resume */}
+              <div className="flex items-center gap-4 pt-6 border-t border-white/10">
+                <span className="text-xs uppercase tracking-wider font-bold text-foreground/50">Connect:</span>
+                <div className="flex items-center gap-3">
                   <a
-                    href="mailto:bbalub420@gmail.com"
-                    className="flex items-center justify-center w-10 h-10 rounded-full glass border border-foreground/10 hover:border-primary/50 transition-all hover:scale-110 hover:shadow-glow"
+                    href="https://github.com/BaluK345"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="p-3 rounded-full glass-3d hover:border-primary/50 hover:bg-primary/20 transition-all hover:scale-110"
+                    aria-label="GitHub"
                   >
-                    <span className="text-xs">M</span>
+                    <Github className="w-4 h-4 text-white" />
                   </a>
                   <a
                     href="https://www.linkedin.com/in/baluk88/"
-                    target="_blank" 
+                    target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center justify-center w-10 h-10 rounded-full glass border border-foreground/10 hover:border-primary/50 transition-all hover:scale-110 hover:shadow-glow"
+                    className="p-3 rounded-full glass-3d hover:border-primary/50 hover:bg-primary/20 transition-all hover:scale-110"
+                    aria-label="LinkedIn"
                   >
-                    <span className="text-xs">L</span>
+                    <Linkedin className="w-4 h-4 text-cyan-400" />
                   </a>
                   <a
-                    href="https://github.com/BaluK345"
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    className="flex items-center justify-center w-10 h-10 rounded-full glass border border-foreground/10 hover:border-primary/50 transition-all hover:scale-110 hover:shadow-glow"
+                    href="mailto:bbalu0420@gmail.com"
+                    className="p-3 rounded-full glass-3d hover:border-primary/50 hover:bg-primary/20 transition-all hover:scale-110"
+                    aria-label="Email"
                   >
-                    <span className="text-xs">G</span>
+                    <Mail className="w-4 h-4 text-purple-400" />
                   </a>
                 </div>
               </div>
             </div>
           </div>
           
-          <div className="w-full md:w-1/2 relative mt-12 md:mt-0">
-            <div className="perspective relative w-full h-[400px] md:h-[500px]">
-              <div className="preserve-3d absolute inset-0 animate-float" style={{ animationDelay: '0.5s' }}>
-                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 md:w-80 md:h-80 rounded-full 
-                  bg-gradient-to-br from-primary to-secondary opacity-20 blur-2xl animate-pulse-slow"></div>
-                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 md:w-72 md:h-72 rounded-full border-2 
-                  border-white/10 backdrop-blur-sm shadow-xl animate-rotate-slow"></div>
-                
+          {/* Hero Right Interactive 3D Canvas & Spatial Avatar */}
+          <div className="w-full lg:w-1/2 relative min-h-[450px] sm:min-h-[500px] flex items-center justify-center">
+            {/* Interactive 3D WebGL Shapes Canvas */}
+            <div className="absolute inset-0 z-0">
+              <Hero3DCanvas />
+            </div>
+
+            {/* Spatial 3D Avatar Frame */}
+            <div className="perspective relative z-10 w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80">
+              <div 
+                ref={avatarRef} 
+                className="preserve-3d w-full h-full rounded-full bg-gradient-to-b from-primary/30 via-secondary/20 to-card border-2 border-primary/40 flex items-center justify-center shadow-glow avatar-pulse scale-0 rotate-12 transition-all duration-700 ease-out p-3 backdrop-blur-md"
+              >
+                <Avatar className="w-full h-full rounded-full overflow-hidden shadow-2xl">
+                  <AvatarImage
+                    src={myImage}
+                    alt="Balu K"
+                    className="object-cover hover:scale-110 transition-transform duration-700"
+                  />
+                  <AvatarFallback className="text-5xl font-bold bg-card">BK</AvatarFallback>
+                </Avatar>
+
+                {/* Floating 3D Micro-Badges */}
                 <div 
-                  ref={avatarRef} 
-                  className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 md:w-60 md:h-60 rounded-full 
-                  bg-gradient-to-b from-black to-background border border-white/10 flex items-center justify-center shadow-glow
-                  scale-0 rotate-12 transition-all duration-700 ease-out overflow-hidden"
+                  className="absolute -top-3 -right-3 glass-3d p-2.5 rounded-full shadow-lg flex items-center gap-1.5 animate-float"
+                  style={{ transform: 'translateZ(40px)' }}
                 >
-                  <Avatar className="w-full h-full">
-                    <AvatarImage
-                      src={myImage}
-                      alt="Balu K"
-                      className="object-cover hover:scale-110 transition-transform duration-500"
-                    />
-                    <AvatarFallback className="text-4xl font-bold">BK</AvatarFallback>
-                  </Avatar>
+                  <Code className="w-4 h-4 text-cyan-400" />
+                  <span className="text-xs font-bold text-white">Full Stack</span>
+                </div>
+
+                <div 
+                  className="absolute -bottom-3 -left-3 glass-3d p-2.5 rounded-full shadow-lg flex items-center gap-1.5 animate-float"
+                  style={{ animationDelay: '1.5s', transform: 'translateZ(50px)' }}
+                >
+                  <Cpu className="w-4 h-4 text-purple-400" />
+                  <span className="text-xs font-bold text-white">AI / Data Science</span>
                 </div>
               </div>
             </div>
@@ -150,10 +180,10 @@ const Hero = () => {
         </div>
       </div>
 
-      <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex flex-col items-center animate-bounce">
-        <span className="text-sm text-foreground/50 mb-1">Scroll Down</span>
+      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center animate-bounce z-10">
+        <span className="text-xs text-foreground/50 mb-1 tracking-widest uppercase">Scroll Down</span>
         <div className="w-1 h-8 relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-b from-primary to-transparent rounded-full animate-pulse-slow"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-primary via-secondary to-transparent rounded-full"></div>
         </div>
       </div>
     </section>

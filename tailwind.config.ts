@@ -119,7 +119,13 @@ export default {
 				"gradient-animation": "gradient-animation 15s ease infinite",
 				"shimmer": "shimmer 2s infinite",
 				"blob": "blob 7s infinite",
+				"marquee": "marquee 30s linear infinite",
 			},
+			keyframes: {
+				marquee: {
+					"0%": { transform: "translateX(0%)" },
+					"100%": { transform: "translateX(-50%)" },
+				},
 			backgroundImage: {
 				'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
 				'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
